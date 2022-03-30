@@ -16,4 +16,6 @@ token est une clé privé qui permet d'utilisé les partie "senssible de l'api"
 | /inventory/create | POST | token, session_token, form_infos | Créer un nouvel inventaire |
 | /inventory/delete | DELETE | token, session_token, inventory_id | Supprime un inventaire |
 | /inventory/edit | PUT | token, session_token, inventory_id, form_infos | Modifie les informations d'un inventaire |
-
+| /inventory/product/add | POST | token, session_token, inventory_id, form_infos | Ajoute un produit dans un inventaire |
+| /inventory/product/edit | PUT | token, session_token, inventory_id, product_id, form_infos | Modifie un produit dans un inventaire |
+| /inventory/product/delete | DELETE | token, session_token, inventory_id, product_id| Supprime un produit dans un inventaire |
